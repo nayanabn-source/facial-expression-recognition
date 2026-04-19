@@ -1,0 +1,7 @@
+data/
+model/
+*.h5
+*.jpg
+*.png
+venv/
+__pycache__/
